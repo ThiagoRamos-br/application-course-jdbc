@@ -7,9 +7,9 @@ import java.util.List;
 
 public interface SellerDao {
 
-    void insert (Department sl);
-    void update (Department sl);
+    void insert (Seller sl);
+    void update (Seller sl);
     void deleteById (Integer id);
     Seller FindById(Integer id);
-    List<Seller> lisSl();
+    List<Seller> findAll();
 }
